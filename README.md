@@ -2,8 +2,8 @@
 
 StudyCards is a small local command-line utility that grows in focused stages.
 
-Current stage: 56
-Latest focus: Record dependency notes
+Current stage: 57
+Latest focus: Add contribution notes
 
 ## Goals
 
